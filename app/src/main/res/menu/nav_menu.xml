@@ -1,0 +1,69 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_add_request"
+        android:icon="@drawable/ic_add"
+        android:title="Thêm yêu cầu máu" />
+
+    <item
+        android:id="@+id/nav_blood_list"
+        android:icon="@drawable/ic_list"
+        android:title="Blood List" />
+    <item
+        android:id="@+id/nav_tracking"
+        android:icon="@drawable/ic_tracking"
+        android:title="Blood Tracking" />
+    <item
+        android:id="@+id/nav_stock"
+        android:icon="@drawable/ic_stock"
+        android:title="Blood Stock" />
+
+    <item
+        android:id="@+id/nav_book_donation"
+        android:icon="@drawable/ic_calendar"
+        android:title="Đặt lịch hiến máu" />
+    <item
+        android:id="@+id/nav_donation_history"
+        android:icon="@drawable/ic_history"
+        android:title="Lịch sử hiến máu" />
+    <item
+        android:id="@+id/nav_donor_list"
+        android:icon="@drawable/ic_people"
+        android:title="Danh sách người hiến máu" />
+    <item
+        android:id="@+id/nav_approve"
+        android:icon="@drawable/ic_check"
+        android:title="Phê duyệt yêu cầu" />
+    <item
+        android:id="@+id/nav_statistics"
+        android:icon="@drawable/ic_statistics"
+        android:title="Thống kê hiến máu" />
+
+
+    <group android:id="@+id/group_logged_out">
+        <item
+            android:id="@+id/nav_login"
+            android:icon="@drawable/ic_login"
+            android:title="Đăng nhập" />
+        <item
+            android:id="@+id/nav_register"
+            android:icon="@drawable/ic_register"
+            android:title="Đăng ký" />
+    </group>
+
+    <group android:id="@+id/group_logged_in">
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_profile"
+            android:title="Hồ sơ cá nhân" />
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="Đăng xuất" />
+    </group>
+
+</menu>
